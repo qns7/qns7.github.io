@@ -992,6 +992,8 @@ footer a:hover { color: var(--orange-text); }
   top: 50%;
   width: 7px;
   height: 370px;
+  border-radius: 999px;
+  overflow: hidden;
   transform: translateY(-50%);
   display: block;
   background: var(--green-pale);
@@ -1000,6 +1002,7 @@ footer a:hover { color: var(--orange-text); }
 
 .section-page .section-progress i {
   display: block;
+  border-radius: inherit;
   width: 100%;
   height: 0;
   background: var(--green);
