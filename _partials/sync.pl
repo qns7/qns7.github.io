@@ -50,11 +50,11 @@ for my $name (qw(head nav footer phoneblock)) {
 my $latest = latest_target();
 
 my %hash;
-for my $f (qw(styles.css section-progress.js cv-viewer.js)) {
+for my $f (qw(styles.css section-progress.css section-progress.js cv-viewer.js)) {
     $hash{$f} = substr(sha1_hex(slurp($f, ':raw')), 0, 8) if -f $f;
 }
 
-for my $page (glob '*.html') {
+for my $page ((glob '*.html'), 'earworq/index.html') {
     my $old = slurp($page, ':encoding(UTF-8)');
     my $new = $old;
     for my $name (keys %part) {
