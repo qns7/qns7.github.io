@@ -992,7 +992,7 @@ footer a:hover { color: var(--orange-text); }
   top: 50%;
   width: 7px;
   height: 370px;
-  border-radius: 999px;
+  border-radius: 3.5px;
   overflow: hidden;
   transform: translateY(-50%);
   display: block;
