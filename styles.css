@@ -514,6 +514,14 @@ section a:hover {
   margin: calc(1rem + 7px) 0 1.5rem;
 }
 
+.media-meta + .media-post-image {
+  margin-top: 1rem;
+}
+
+.media-post > .media-post-image:last-child {
+  margin-bottom: 0;
+}
+
 .media-post-image img {
   display: block;
   width: 100%;
