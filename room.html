@@ -22,6 +22,7 @@
   <link rel="stylesheet" href="section-progress.css?v=a98965eb">
   <script defer src="section-progress.js?v=0d0f4bd3"></script>
 <!-- @/head -->
+  <link rel="stylesheet" href="maqos.css">
 </head>
 <body class="section-page room-page">
 <!-- @phoneblock -->
@@ -42,12 +43,58 @@
         <p class="room-body">
           "General gear", desk- and audio-setup, objects, photos, (visual) art, and more from "A Study<s>Room</s> of Qns’ Own".
         </p>
+        <div class="media-post" id="maqos">
+          <div class="media-meta"><span class="media-date">2026-12-09</span></div>
+          <h3 id="maqos-title">maqOS</h3>
+          <p class="maqos-subtitle">Making macOS my own.</p>
+          <p class="media-text">After having used Windows and Linux all my life, I bought my first MacBook in April 2024. I've been tinkering with macOS pretty much ever since. In September I left myself <a href="#macos-note">a little note here</a> to finally document the setup and do something about the README. Well, here we are.</p>
+          <figure class="media-post-image">
+            <a href="maqos-desktop.jpeg" aria-label="View the full-size maqOS desktop screenshot"><img src="maqos-desktop.jpeg" width="2400" height="1558" alt="My MacBook desktop with a single narrow SketchyBar across the top."></a>
+            <figcaption>The built-in display on 9 December 2026. Click for the full-size screenshot if you'd like to read the bar.</figcaption>
+          </figure>
+          <h4>A bit of philosophy.</h4>
+          <p class="media-text">I'd like to have as much control over my computer as possible with as few tools as possible. The latter part is somewhat debatable, looking at my Brewfile ... 😬 What I do like is being able to open a config in a text editor, change one line and have the computer do exactly what I want.</p>
+          <p class="media-text">Take the play key. If I'm listening to foobar2000 and happen to have a video open in Safari, I still want that key to go to foobar2000. If foobar2000 isn't running, I'd quite like absolutely nothing to happen. That little preference ended up getting its own little app, <a href="https://github.com/qns7/mkff">mkff</a>.</p>
+          <h4>The keyboard (and the mouse).</h4>
+          <p class="media-text">On both the MacBook and my Keychron Q1, I tap Caps Lock for Escape and hold it for Control. That puts a whole layer of app shortcuts under my left little finger. The Q1 runs my own QMK configuration so I can move between the two keyboards without having to think about which one I'm sitting at.</p>
+          <figure class="maqos-path">
+            <svg viewBox="0 0 448 220" role="img" aria-labelledby="maqos-path-title maqos-path-desc">
+              <title id="maqos-path-title">From Caps Lock and E to a Finder window</title>
+              <desc id="maqos-path-desc">On the MacBook or Keychron Q1 with QMK, Karabiner turns held Caps Lock into Control. skhd binds Control and E to the open_folder script. Finder opens Shelf and yabai places its window on the left.</desc>
+              <g text-anchor="end">
+                <text x="192" y="26">MacBook / Q1 (QMK)</text>
+                <text x="192" y="69">Karabiner-Elements</text>
+                <text x="192" y="112">skhd</text>
+                <text x="192" y="155">open_folder</text>
+                <text x="192" y="198">Finder + yabai</text>
+              </g>
+              <path d="M209 21v169m-4 -5 4 5 4 -5"/>
+              <g class="note">
+                <text x="228" y="26">hold Caps Lock, press E</text>
+                <text x="228" y="69">Caps Lock → Control</text>
+                <text x="228" y="112">run Control + E binding</text>
+                <text x="228" y="155">open ~/Shelf in Finder</text>
+                <text x="228" y="198">snap to the left half</text>
+              </g>
+            </svg>
+            <figcaption>One shortcut, all the way from my little finger to a folder.</figcaption>
+          </figure>
+          <p class="media-text">I use yabai with floating windows. Sometimes I want Finder to take up exactly half a screen, sometimes I just want to leave a window where I put it. And I DO like using a mouse (and a trackball). Point at a window and it gets focus. Switch windows with the keyboard and the pointer comes along. Either way I can carry on with the hand that's already there.</p>
+          <h4>A somewhat different menu bar.</h4>
+          <p class="media-text">There's no permanent bar on the external monitor. On the MacBook, SketchyBar keeps an eye on my spaces, windows, disks and audio output, among other things. The items update independently. Moving a window gives the spaces item something to do, but my audio interface has no reason to get involved.</p>
+          <p class="media-text">My favourite bit is at the far right of the screenshot. <code>09.12:3:50</code> means 9 December, Wednesday (day three), week 50. If I actually want the time, I press a hotkey and it stays up for 3.7 seconds. Why 3.7? Well ... I really like 3's and 7's. You'll find a few more of those in the scripts.</p>
+          <h4>My Mac in a Git repository.</h4>
+          <p class="media-text">By now the repo lives at <code>~/.config</code>. Alongside the scripts it holds my macOS preferences, app settings, Brewfile and keyboard firmware. If I wiped the Mac tomorrow, I could restore most of what makes it feel like mine. I'd still have to grant permissions, put my licences back and restore my foobar2000 library by hand. At least now there's a list.</p>
+          <p class="media-text">The part I appreciate most when I'm tinkering is <code>ug</code>. It picks up changed settings, updates the Brewfile and generates the hotkey list from the configs before committing and pushing. I can even compare a changed shortcut with the previous version using fake commands. Quite handy when the thing I'm testing would otherwise move the window I'm reading.</p>
+          <p class="media-text">I've put the details in the <a href="https://github.com/qns7/macOS.qotfiles#readme">macOS.qotfiles README</a>. If one shortcut or one little script makes somebody else's Mac nicer to use, all the better. As for mine ... half the fun is in tinkering with the thing.</p>
+        </div>
         <div class="media-post" id="macos-note">
           <div class="media-meta">
             <span class="media-date">2026-09-14</span>
           </div>
           <p class="media-text">
             Note to myself: Write a complete report about my macOS setup and, ideally, overhaul the complete README and documentation of the accompanying <a href="https://github.com/qns7/macOS.qotfiles" target="_blank" rel="noopener noreferrer">GitHub repository<svg aria-hidden="true" width="1ex" height="1ex" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M.6 11.4 11.3.7M2.5.7h8.8v8.8"/></svg></a> as well.
+            <a href="#maqos">Done, 9 December.</a>
           </p>
         </div>
         <!-- <div class="room-list">

@@ -1,0 +1,15 @@
+#maqos h3, #maqos h4, .maqos-subtitle {
+  font-family: 'Instrument Serif', serif;
+  font-weight: 400;
+  line-height: 1.15;
+}
+#maqos h3 { margin-top: 1rem; font-size: 3rem; }
+.maqos-subtitle { color: var(--green); font-size: 1.6rem; font-style: italic; margin-bottom: 1.25rem; }
+#maqos h4 { margin: 1.7rem 0 .55rem; font-size: 1.65rem; }
+#maqos figcaption { margin-top: .5rem; color: var(--ink-muted); font: .75rem/1.6 'Geist Mono', monospace; }
+.maqos-path { margin: 1.25rem 0; padding: 1rem 0; border-block: 1px solid var(--rule); }
+.maqos-path svg { display: block; width: min(100%, 28rem); height: auto; margin: auto; }
+.maqos-path text { fill: var(--ink); font: 14px 'Geist Mono', monospace; }
+.maqos-path .note { fill: var(--ink-muted); font: 13px 'Libre Baskerville', serif; }
+.maqos-path path { fill: none; stroke: var(--green); }
+#maqos code { font: .92em 'Geist Mono', monospace; }
