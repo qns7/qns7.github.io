@@ -15,23 +15,32 @@
   display: grid;
   place-content: center;
   justify-items: center;
-  gap: 0.85rem;
+  isolation: isolate;
   background: #22201e;
   color: #fff8ec;
   font: 1rem Georgia, serif;
   text-decoration: none;
 }
 
+.youtube-play img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
 .youtube-play span {
   padding: 0.55rem 1.15rem;
-  border: 1px solid currentColor;
+  background: #22201eee;
+  font: 1.5rem/1.2 sans-serif;
   border-radius: 0.6rem;
 }
 
 .youtube-play:hover span,
 .youtube-play:focus-visible span {
-  color: #22201e;
-  background: #fff8ec;
+  background: #c00;
 }
 
 .youtube-play:focus-visible {
