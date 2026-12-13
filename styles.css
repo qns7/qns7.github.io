@@ -235,6 +235,20 @@ section:last-child { border-bottom: none; }
   padding: 0 2.5rem;
 }
 
+.music-title,
+.poems-title,
+.room-title,
+.academia-title,
+.ranournal-title,
+.dispatches-title {
+  font-family: 'Instrument Serif', serif;
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--ink);
+  margin-bottom: 0.4rem;
+}
+
 /* ─── HOME ─────────────────────────────────────────────────── */
 #home {
   display: flex;
@@ -321,15 +335,6 @@ section:last-child { border-bottom: none; }
 /* ─── MUSIC ─────────────────────────────────────────────────── */
 #music { background: var(--bg); }
 
-.music-title {
-  font-family: 'Instrument Serif', serif;
-  font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 400;
-  line-height: 1.1;
-  color: var(--ink);
-  margin-bottom: 0.4rem;
-}
-
 .music-title em {
   font-style: italic;
   color: var(--orange);
@@ -407,15 +412,6 @@ section:last-child { border-bottom: none; }
 /* ─── WORDS ─────────────────────────────────────────────────── */
 #words { background: var(--bg); }
 
-.poems-title {
-  font-family: 'Instrument Serif', serif;
-  font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 400;
-  line-height: 1.1;
-  color: var(--ink);
-  margin-bottom: 0.4rem;
-}
-
 .poems-ampersand {
   color: var(--green);
 }
@@ -461,15 +457,6 @@ section:last-child { border-bottom: none; }
 
 /* ─── ROOM ──────────────────────────────────────────────────── */
 #room { background: var(--bg); }
-
-.room-title {
-  font-family: 'Instrument Serif', serif;
-  font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 400;
-  line-height: 1.1;
-  color: var(--ink);
-  margin-bottom: 0.4rem;
-}
 
 .room-title .accent { color: var(--orange); }
 
@@ -653,17 +640,7 @@ section a:hover {
 /* ─── ACADEMIA ──────────────────────────────────────────────── */
 #academia { background: var(--bg); }
 
-.academia-title {
-  font-family: 'Instrument Serif', serif;
-  font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 400;
-  line-height: 1.1;
-  color: var(--ink);
-  margin-bottom: 0.4rem;
-}
-
 .academia-title span {
-  display: block;
   font-style: italic;
   color: var(--orange);
 }
@@ -863,15 +840,6 @@ section a:hover {
 /* ─── RANOURNAL ─────────────────────────────────────────────── */
 #ranournal { background: var(--bg); }
 
-.ranournal-title {
-  font-family: 'Instrument Serif', serif;
-  font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 400;
-  line-height: 1.1;
-  color: var(--ink);
-  margin-bottom: 0.4rem;
-}
-
 .ranournal-title em {
   font-style: italic;
   color: var(--green);
@@ -912,15 +880,6 @@ section a:hover {
 
 /* ─── DISPATCHES ────────────────────────────────────────────── */
 #dispatches { background: var(--bg); }
-
-.dispatches-title {
-  font-family: 'Instrument Serif', serif;
-  font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 400;
-  line-height: 1.1;
-  color: var(--ink);
-  margin-bottom: 0.4rem;
-}
 
 .dispatches-title em {
   font-style: italic;
