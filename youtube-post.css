@@ -20,8 +20,7 @@
   position: fixed;
   inset: 0;
   display: grid;
-  place-content: center;
-  justify-items: center;
+  place-items: end start;
   isolation: isolate;
   background: #22201e;
   /* The iframe has its own document, so repeat the site’s --green here. */
@@ -44,7 +43,7 @@
   text-box-edge: ex alphabetic;
   font-size: clamp(1.5rem, 3vw, 2rem);
   padding: 0.65em 0.85em;
-  border-radius: 0.3em;
+  border-radius: 0 0.3em 0 0;
   background: #e8e2d9;
 }
 
