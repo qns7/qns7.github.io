@@ -50,11 +50,12 @@ for my $name (qw(head nav footer phoneblock)) {
 my $latest = latest_target();
 
 my %hash;
-for my $f (qw(styles.css section-progress.css section-progress.js cv-viewer.js)) {
+for my $f (qw(styles.css section-progress.css section-progress.js cv-viewer.js maqos.css youtube-post.css)) {
     $hash{$f} = substr(sha1_hex(slurp($f, ':raw')), 0, 8) if -f $f;
 }
 
-for my $page ((glob '*.html'), 'earworq/index.html') {
+for my $page ((glob '*.html'), 'earworq/index.html', '_partials/youtube-post.html') {
+    next unless -f $page;
     my $old = slurp($page, ':encoding(UTF-8)');
     my $new = $old;
     for my $name (keys %part) {
@@ -65,7 +66,7 @@ for my $page ((glob '*.html'), 'earworq/index.html') {
     }
     $new =~ s{(<a class="home-logo-link" href=")[^"]*(")}{$1$latest$2};
     for my $f (keys %hash) {
-        $new =~ s{((?:href|src)="/?\Q$f\E)(?:\?v=[A-Za-z0-9]*)?"}{$1?v=$hash{$f}"}g;
+        $new =~ s{((?:href|src)=(['"])/?\Q$f\E)(?:\?v=[A-Za-z0-9]*)?\2}{$1?v=$hash{$f}$2}g;
     }
     next if $new eq $old;
     open my $fh, '>:encoding(UTF-8)', $page or die "$page: $!";
