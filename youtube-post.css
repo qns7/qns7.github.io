@@ -15,6 +15,14 @@
   background: #22201e;
 }
 
+.media-text + .youtube-player {
+  margin-top: 1.5rem;
+}
+
+.youtube-player + .media-text {
+  margin-top: 1rem;
+}
+
 /* The play link fills the local preview inside the iframe. */
 .youtube-play {
   position: fixed;
